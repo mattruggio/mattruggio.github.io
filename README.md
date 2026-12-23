@@ -348,9 +348,9 @@ header. Posts get a slim sticky header linking back home.
 uncapped list unbalances the two and pushes everything else off the screen. `/articles/`
 is the full index, linked both from the `articles` heading and from beneath the last entry.
 The cap is tuned against how much is in the projects column rather than chosen for its own
-sake: measured at the 860px max width against two illustrated project cards, three entries
-leave the columns within about 20px of each other. Revisit the number whenever either
-column gains or loses an entry.
+sake: measured at the 860px max width against two illustrated project cards and one tool,
+three entries end about 145px above the projects column, and four would run about 125px
+past it. Revisit the number whenever either column gains or loses an entry.
 Anything that wants to send a reader to "all posts" should point at `/articles/`, not at
 `/`, which is why the back-links on posts, tag archives, and the tag index all do.
 
