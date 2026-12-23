@@ -12,6 +12,6 @@
 - title: "Hoops"
   description: "A private training log for tracking made shots, push-ups, and wall sits, with streaks, trends, and badges."
   site: "https://hoops.rugg.io"
-  image: "/assets/images/hoops.png"
-  image_alt: "Terminal-style Hoops project card reading Every shot counts."
+  image: "/assets/images/hoops.jpg"
+  image_alt: "Pixel art of a basketball player leaping up a rising bar chart with a glowing ball, beside the words Hoops and Level Up"
   tech: [go, postgresql, turbo]
